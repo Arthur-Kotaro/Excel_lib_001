@@ -1,0 +1,6 @@
+"C:\Program Files\JetBrains\CLion2024.3\bin\cmake\win\x64\bin\cmake.exe" -G "MinGW Makefiles" -S F:\Code\C++\Excel_lib_001 -B F:\Code\C++\Excel_lib_001\build
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+Doxygen need to be installed to generate the doxygen documentation
+-- Configuring done (2.9s)
+-- Generating done (2.1s)
+-- Build files have been written to: F:/Code/C++/Excel_lib_001/build

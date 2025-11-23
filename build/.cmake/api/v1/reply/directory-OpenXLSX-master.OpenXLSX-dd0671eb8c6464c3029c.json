@@ -1,0 +1,165 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"OpenXLSX-master/OpenXLSX/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 290,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 296,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 301,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 307,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 327,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 346,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "include/OpenXLSX/headers",
+			"paths" : 
+			[
+				"build/OpenXLSX-master/OpenXLSX/OpenXLSX-Exports.hpp"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "include/OpenXLSX/headers",
+			"paths" : 
+			[
+				"OpenXLSX-master/OpenXLSX/headers/IZipArchive.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLCell.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLCellIterator.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLCellRange.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLCellReference.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLCellValue.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLColor.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLColumn.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLCommandQuery.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLComments.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLConstants.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLContentTypes.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLDateTime.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLDocument.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLDrawing.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLException.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLFormula.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLIterator.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLMergeCells.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLProperties.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLRelationships.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLRow.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLRowData.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLSharedStrings.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLSheet.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLStyles.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLTables.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLWorkbook.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLXmlData.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLXmlFile.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLXmlParser.hpp",
+				"OpenXLSX-master/OpenXLSX/headers/XLZipArchive.hpp"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "include/OpenXLSX",
+			"paths" : 
+			[
+				"OpenXLSX-master/OpenXLSX/OpenXLSX.hpp"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 4,
+			"component" : "lib",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"output/libOpenXLSX.a"
+			],
+			"targetId" : "OpenXLSX::@2fc33ce0d92f98d5d00a",
+			"targetIndex" : 11,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 5,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/OpenXLSX",
+			"paths" : 
+			[
+				"OpenXLSX-master/OpenXLSX/OpenXLSXConfig.cmake",
+				"build/OpenXLSX-master/OpenXLSX/OpenXLSX/OpenXLSXConfigVersion.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 6,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/OpenXLSX",
+			"exportName" : "OpenXLSXTargets",
+			"exportTargets" : 
+			[
+				{
+					"id" : "OpenXLSX::@2fc33ce0d92f98d5d00a",
+					"index" : 11
+				}
+			],
+			"paths" : 
+			[
+				"OpenXLSX-master/OpenXLSX/CMakeFiles/Export/c72cc94553a1a0c9b05f75dae42fb1d7/OpenXLSXTargets.cmake"
+			],
+			"type" : "export"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "OpenXLSX-master/OpenXLSX",
+		"source" : "OpenXLSX-master/OpenXLSX"
+	}
+}

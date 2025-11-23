@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "OpenXLSX-master/Examples/external/nowide",
+		"source" : "OpenXLSX-master/Examples/external/nowide"
+	}
+}
